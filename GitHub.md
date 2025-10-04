@@ -1,5 +1,4 @@
 
-```markdown
 # GitHub Learn Content (As of 01 October 2025)
 
 ## Overview  
