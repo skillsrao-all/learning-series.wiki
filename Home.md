@@ -161,6 +161,69 @@ Information Security Administrator | 4 Days | Microsoft 365 | Administrator | In
 </body>
 </html>
 
+# Microsoft Learn Content (As of 03 October 2025)
+
+## Overview  
+
+- **1 Course**  
+- **14 Learning Paths**  
+- **55 Modules**  
+- **Total: 70 items**
+
+---
+
+## Roles  
+
+- Administrator  
+- Auditor  
+- Business Owner  
+- Business User  
+- Data Analyst  
+- Data Engineer  
+- Developer  
+- Information Protection and Compliance Administrator  
+- K-12 Educator  
+- Privacy Manager  
+- Risk Practitioner  
+- School Leader  
+- Security Engineer  
+- Security Operations Analyst  
+- Student  
+- Technology Manager  
+
+---
+
+## Levels  
+
+- Beginner  
+- Intermediate  
+
+---
+
+## Subjects  
+
+- Artificial Intelligence  
+- Business Applications  
+- Communication  
+- Data Management  
+- Security  
+- Cloud Security  
+- Compliance  
+- Identity and Access  
+- Information Protection and Governance  
+- Insider Risk  
+- Threat Protection  
+- Technical Infrastructure  
+- Cloud Computing  
+
+---
+
+# Courses  
+
+| Title | Duration | Product | Role | Level |
+|-------|----------|---------|------|-------|
+| **Information Security Administrator** | 4 Days | Microsoft 365 | Administrator | Intermediate |
+
 # Learning Paths
 
 | Title | Duration | Product | Role | Level |
